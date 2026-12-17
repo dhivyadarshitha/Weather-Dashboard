@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #101c3c, #263f75, #5478b8);
+    color: white;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.container > p {
+    margin-bottom: 25px;
+    color: #dce7ff;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input {
+    width: 65%;
+    max-width: 400px;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+}
+
+button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #ffca55;
+    color: #17264b;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ffdf8a;
+}
+
+#message {
+    min-height: 25px;
+    color: #ffe19a;
+}
+
+.weather-info {
+    margin: 20px auto;
+}
+
+.weather-card {
+    background: rgba(255,255,255,0.13);
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 450px;
+    margin: auto;
+}
+
+.weather-card h2 {
+    margin-bottom: 15px;
+}
+
+.temperature {
+    font-size: 45px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.forecast {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.forecast-card {
+    background: rgba(255,255,255,0.13);
+    padding: 20px 10px;
+    border-radius: 12px;
+}
+
+.forecast-card p {
+    margin: 10px 0;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+#recentCities {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+#recentCities button {
+    background: #dce7ff;
+}
+
+@media (max-width: 500px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .search-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    input, .search-box button {
+        width: 100%;
+        max-width: 400px;
+    }
+}
+::details-content
